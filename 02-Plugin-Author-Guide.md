@@ -67,6 +67,10 @@ This file will need to be added to the `/repositories` directory. The name of th
 
 These properties are required. They will be used in your plugin's card in the _Entrepôt_ tab of the "Add Plugins" Administration screen.
 
+#### The `author` property
+
+It needs to be your GitHub username e.g. `https://github.com/{username}/{repository}`.
+
 ### The `description` property
 
 It will be used in your plugin's card in the _Entrepôt_ tab of the "Add Plugins" Administration screen. This is required. You need to include at least the american (`en_US`) version of the description of your plugin.
