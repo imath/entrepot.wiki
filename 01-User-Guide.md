@@ -1,6 +1,6 @@
 # Using Entrepôt
 
-Thanks to _Entrepôt_ you can enjoy an alternative source of public & free Plugins that are hosted on Github.com. Once activated, you will be able to **browse**, **install**, **activate** and **upgrade** the registered plugins directly from your WordPress Administration.
+Thanks to _Entrepôt_ you can enjoy an alternative source of public & free Plugins that are hosted on GitHub.com. Once activated, you will be able to **browse**, **install**, **activate** and **upgrade** the registered plugins directly from your WordPress Administration.
 
 ## Installation
 
@@ -52,7 +52,7 @@ If you wish to contribute to a plugin, you can display the plugin details by cli
 
 ![changelog](https://cldup.com/PtVsEsUJz4.png)
 
-You will open this modal window. At the bottom of it you will find the "Contribute" button you can click to submit a new pull request on the plugin's Github repository. You can also click on the "Report an issue" blue button to inform the plugin's author of a bug. In this case, make sure to describe your WordPress configuration and the steps to reproduce the issue into the report you'll write.
+You will open this modal window. At the bottom of it you will find the "Contribute" button you can click to submit a new pull request on the plugin's GitHub repository. You can also click on the "Report an issue" blue button to inform the plugin's author of a bug. In this case, make sure to describe your WordPress configuration and the steps to reproduce the issue into the report you'll write.
 
 ## Flagging an Entrepôt plugin.
 
