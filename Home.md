@@ -1,10 +1,10 @@
 # What is "Entrepôt" about ?
 
-Most of my plugins are _publically_ hosted on Github.com. They are completely **free** and i've stopped hosting them on the WordPress.org Plugins directory. Doing so I lost one very cool feature introduced in WordPress 2.5: the possibility for users to install & upgrade my plugins directly from their WordPress' site Administration.
+Most of my plugins are _publically_ hosted on GitHub.com. They are completely **free** and i've stopped hosting them on the WordPress.org Plugins directory. Doing so I lost one very cool feature introduced in WordPress 2.5: the possibility for users to install & upgrade my plugins directly from their WordPress' site Administration.
 
 That's why I've built _Entrepôt_. I wanted to "restore" this feature to ease users life about downloading and upgrading my WordPress plugins.
 
-Then I thought some Plugin authors, like me, may be interested to list the free WordPress plugins they are only hosting on Github.com and enjoy the _Entrepôt_ Install & Upgrade features. That's why I've decided to open it.
+Then I thought some Plugin authors, like me, may be interested to list the free WordPress plugins they are only hosting on GitHub.com and enjoy the _Entrepôt_ Install & Upgrade features. That's why I've decided to open it.
 
 ![The Entrepôt Tab](https://cldup.com/UClN7C5nqq.png)
 
