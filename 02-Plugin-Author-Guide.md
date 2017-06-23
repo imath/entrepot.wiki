@@ -1,6 +1,6 @@
 ## Making your plugin ready for the Entrepôt.
 
-_Entrepôt_ is using a specific process to install and upgrade the plugin you wish to register. The easiest part of this process is to include in your plugin's main file header tags a new tag containing the URL to your plugin's Github repository. Below is the main plugin's file header tags of _Entrepôt_.
+_Entrepôt_ is using a specific process to install and upgrade the plugin you wish to register. The easiest part of this process is to include in your plugin's main file header tags a new tag containing the URL to your plugin's GitHub repository. Below is the main plugin's file header tags of _Entrepôt_.
 
 ### A specific plugin header tag
 
@@ -9,7 +9,7 @@ _Entrepôt_ is using a specific process to install and upgrade the plugin you wi
 /**
  * Plugin Name: Entrepôt
  * Plugin URI: https://github.com/imath/entrepot/
- * Description: Une liste d'extensions gratuites hébergées sur Github.com.
+ * Description: Une liste d'extensions gratuites hébergées sur GitHub.com.
  * Version: 1.0.0
  * Requires at least: 4.8
  * Tested up to: 4.8
@@ -23,17 +23,17 @@ _Entrepôt_ is using a specific process to install and upgrade the plugin you wi
  */
 ```
 
-As you can see above the new tag to add is `GitHub Plugin URI:`. This tag is also used by the Github updater plugin, so people can always have the choice to use _Entrepôt_ or the [Github Updater](https://github.com/afragen/github-updater) plugin.
+As you can see above the new tag to add is `GitHub Plugin URI:`. This tag is also used by the GitHub updater plugin, so people can always have the choice to use _Entrepôt_ or the [GitHub Updater](https://github.com/afragen/github-updater) plugin.
 
-### Github releases to archive your stable tags.
+### GitHub releases to archive your stable tags.
 
-_Entrepôt_ is using the Github **releases** feature to perform installs and upgrades. So you'll need to use it and add each stable tag of your plugin as a new Github release. If you are not familiar with this, i advise you to read this [help resource](https://help.github.com/articles/creating-releases/).
+_Entrepôt_ is using the GitHub **releases** feature to perform installs and upgrades. So you'll need to use it and add each stable tag of your plugin as a new GitHub release. If you are not familiar with this, i advise you to read this [help resource](https://help.github.com/articles/creating-releases/).
 
 NB: the description you will add to your release will be used by _Entrepôt_ when users will click on the on the "View version `tag` details" link of the "Plugins" WordPress Administration screen. I strongly advise you to write this description for each release.
 
 ### Binding the WordPress ready plugin's archive file to your release
 
-Before publishing your Github release, make sure to create an archive of your plugin the way the WordPress plugins API expects it. The name of this archive must have the same name than the folder of your plugin in `/wp-content/plugins`. For instance, each release of the _Entrepôt_ plugin will contain a binded binary named `entrepot.zip`.
+Before publishing your GitHub release, make sure to create an archive of your plugin the way the WordPress plugins API expects it. The name of this archive must have the same name than the folder of your plugin in `/wp-content/plugins`. For instance, each release of the _Entrepôt_ plugin will contain a binded binary named `entrepot.zip`.
 
 This zip file will be the one used by _Entrepôt_ to install and update your plugin. **Make sure to include it for each release**.
 
@@ -57,8 +57,8 @@ This file will need to be added to the `/repositories` directory. The name of th
 	"releases": "https://github.com/imath/entrepot/releases",
 	"issues": "https://github.com/imath/entrepot/issues",
 	"description": {
-		"en_US" : "Entrepôt, a list of free Github.com hosted plugins.",
-		"fr_FR" : "Entrepôt, une liste d'extensions gratuites hébergées sur Github.com."
+		"en_US" : "Entrepôt, a list of free GitHub.com hosted plugins.",
+		"fr_FR" : "Entrepôt, une liste d'extensions gratuites hébergées sur GitHub.com."
 	},
 	"README": "https://raw.githubusercontent.com/imath/entrepot/master/README.md"
 }
