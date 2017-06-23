@@ -9,10 +9,10 @@ Then I thought some Plugin authors, like me, may be interested to list the free 
 ![The Entrepôt Tab](https://cldup.com/UClN7C5nqq.png)
 
 + Plugin authors can permanently or temporarly list their plugins into the _Entrepôt_.
-+ Plugin authors can easily register and unregister their plugins at anytime by simply pulling a request to this repository, [read more about it](./02-Plugin-Author-Guide.md).
++ Plugin authors can easily register and unregister their plugins at anytime by simply pulling a request to this repository, [read more about it](./02-Plugin-Author-Guide).
 + Users who installed and activated _Entrepôt_ will find a new Tab within their WordPress "Add Plugins" Administration screen from which they will be able to **browse**, **install**, **activate** and **upgrade** the registered plugins.
 
 ## Table of content
 
-- [User guide](./01-User-Guide.md)
-- [Plugin author guide](./02-Plugin-Author-Guide.md)
+- [User guide](./01-User-Guide)
+- [Plugin author guide](./02-Plugin-Author-Guide)
