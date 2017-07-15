@@ -86,3 +86,14 @@ Unused for now. Depending on the popularity of the _Entrepôt_ and the number of
 ### The `README` property
 
 Optional (but advised!). Used when a user clicks on the "View details" link of the plugin's row into the "Plugins" Administration screen, or when the user clicks on the "More details" link of the plugin's card into the _Entrepôt_ tab of the "Add Plugins" Administration screen
+
+### The `dependencies` property
+
+Optionnal. Introduced in **version 1.1.0**. This property allows you to display the plugin dependencies of your plugin. It's an array of objects where the object key is the name of the function that needs to be available for your plugin to run. The value is the plugin name of your dependency. You can have more than one dependency. For instance here is the `dependencies` parameter of the BP Idea Stream plugin:
+
+```js
+"dependencies": [
+	{ "bp_get_displayed_user": "BuddyPress 2.6+" },
+	{ "wp_idea_stream_upgrade_to_2_4": "WP Idea Stream 2.4+" }
+],
+```
