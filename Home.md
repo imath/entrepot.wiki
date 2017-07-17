@@ -16,3 +16,5 @@ Then I thought some Plugin authors, like me, may be interested to list the free 
 
 - [User guide](./01-User-Guide)
 - [Plugin author guide](./02-Plugin-Author-Guide)
+- [The Entrepôt Upgrade API](./03-Enjoying-the-Entrep%C3%B4t-Upgrade-API)
+- [The Entrepôt Notices Center](./04-A-discreet-admin-notices-center)
