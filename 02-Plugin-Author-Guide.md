@@ -60,7 +60,12 @@ This file will need to be added to the `/repositories` directory. The name of th
 		"en_US" : "Entrepôt, a list of free GitHub.com hosted plugins.",
 		"fr_FR" : "Entrepôt, une liste d'extensions gratuites hébergées sur GitHub.com."
 	},
-	"README": "https://raw.githubusercontent.com/imath/entrepot/master/README.md"
+	"README": "https://raw.githubusercontent.com/imath/entrepot/master/README.md",
+	"urls": {
+		"history": "https://raw.githubusercontent.com/imath/entrepot/master/CHANGELOG.md",
+		"donate": "https://paypal.me/imath",
+		"wiki": "https://github.com/imath/entrepot/wiki"
+	}
 }
 ```
 ### The `name`, `author`, `slug`, `releases` and `issues` properties
@@ -97,3 +102,7 @@ Optionnal. Introduced in **version 1.1.0**. This property allows you to display 
 	{ "wp_idea_stream_upgrade_to_2_4": "WP Idea Stream 2.4+" }
 ],
 ```
+
+### The `urls` property
+
+Optional. Introduced in **version 1.2.0**. This property allows you to display more links into the modal that pops when a user clicks on the "View details" link of the plugin's row into the "Plugins" Administration screen, or when the user clicks on the "More details" link of the plugin's card into the _Entrepôt_ tab of the "Add Plugins" Administration screen. You can now include a link to the CHANGELOG.md, a donate link, and a link to the Wiki of your repository.
