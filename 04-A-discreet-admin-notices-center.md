@@ -12,6 +12,10 @@ Sometimes there are so many notices in your WordPress dashboard, you can't even 
 
 You finally can see your dashboard as the Notices center is very discreet. It's located before the "Screen Options" & "Help" tabs at the top of the screen. You just need to click on the tab to make the notices appear.
 
-![Admin notices by types](https://cldup.com/1FQ5FVAEh9.png)
+![Admin notices by types](https://cldup.com/C43ys_nZa5.png)
 
-Notices will be organized by types (upgrade, error or infomation). Error and Information types can be **permanently** removed if you think the message is not relative to the plugin's features (eg: an advertisment). 
+Notices will be organized by types (upgrades, errors, success or information). Errors, Sucess and Information types can be **permanently** removed if you think the message is not relative to the plugin's features (eg: an advertisment). To do so you can simply click on the red trash button on the right.
+
+![Admin notices by types](https://cldup.com/UNQEHYC7BR.png)
+
+You can also choose to display one of the admin notices into the dashboard by clicking on the corresponding magnifying glass button.
