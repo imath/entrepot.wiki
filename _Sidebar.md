@@ -1,9 +1,10 @@
 ## [Home](./Home.md)
 
 1. User Guides
-  - Installation
-  - [Entrepôt Plugin repositories](./01-User-Guide)
-  - [Admin Notices center](./04-A-discreet-admin-notices-center)
+  - [Installation](./1-1-Install)
+  - [Entrepôt Plugin repositories](./1-2-Entrepot-Plugin-Repositories)
+  - [Admin Notices center](./1-3-Admin-notices-center)
 2. Developer Guides
-  - [Registering a Plugin repository](./02-Plugin-Author-Guide)
-  - [Using the Upgrade API](./03-Enjoying-the-Entrep%C3%B4t-Upgrade-API)
+  - [Using GitHub Release](./2-1-Using-Github-Releases)
+  - [Registering a Plugin repository](./2-2-Registering-a-Plugin)
+  - [Using the Upgrade API](./2-3-Enjoying-the-Upgrade-API)

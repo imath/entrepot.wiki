@@ -2,16 +2,6 @@
 
 Thanks to _Entrepôt_ you can enjoy an alternative source of public & free Plugins that are hosted on GitHub.com. Once activated, you will be able to **browse**, **install**, **activate** and **upgrade** the registered plugins directly from your WordPress Administration.
 
-## Installation
-
-The installation process is manual. I advise you to follow the following steps:
-
-- Go to the _Entrepôt_ [releases](https://github.com/imath/entrepot/releases) page
-- From the latest stable tag release note, download the `entrepot.zip` file,
-- Use the WordPress tool to Upload and Install a new plugin,
-- Upload the downloaded `entrepot.zip` file,
-- Activate _Entrepôt_.
-
 ## Browsing the Entrepôt
 
 To browse the _Entrepôt_ you need to open the "Add Plugins" Plugins' sub menu of your WordPress Administration. If you use a multisite configuration, you need to do this at the Network Administration level.
