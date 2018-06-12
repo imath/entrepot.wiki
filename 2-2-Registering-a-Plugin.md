@@ -1,8 +1,8 @@
-## Making your plugin ready for the Entrepôt.
+# Making your plugin ready for the Entrepôt.
 
 _Entrepôt_ is using a specific process to install and upgrade the plugin you wish to register. The easiest part of this process is to include in your plugin's main file header tags a new tag containing the URL to your plugin's GitHub repository. Below is the main plugin's file header tags of _Entrepôt_.
 
-### A specific plugin header tag
+## A specific plugin header tag
 
 ```php
 <?php
@@ -25,7 +25,7 @@ _Entrepôt_ is using a specific process to install and upgrade the plugin you wi
 
 As you can see above the new tag to add is `GitHub Plugin URI:`. This tag is also used by the GitHub updater plugin, so people can always have the choice to use _Entrepôt_ or the [GitHub Updater](https://github.com/afragen/github-updater) plugin.
 
-## Registering to the Entrepôt
+# Registering to the Entrepôt
 
 To register your plugin you simply need to submit a Pull Request on this repository to add a JSON file containing all the informations _Entrepôt_ will need to install and keep your plugin updated on users' WordPress sites.
 
@@ -56,31 +56,31 @@ This file will need to be added to the `/repositories` directory. The name of th
 	}
 }
 ```
-### The `name`, `author`, `slug`, `releases` and `issues` properties
+## The `name`, `author`, `slug`, `releases` and `issues` properties
 
 These properties are required. They will be used in your plugin's card in the _Entrepôt_ tab of the "Add Plugins" Administration screen.
 
-#### The `author` property
+### The `author` property
 
 It needs to be your GitHub username e.g. `https://github.com/{username}/{repository}`.
 
-### The `description` property
+## The `description` property
 
 It will be used in your plugin's card in the _Entrepôt_ tab of the "Add Plugins" Administration screen. This is required. You need to include at least the american (`en_US`) version of the description of your plugin.
 
-### The `icon` property
+## The `icon` property
 
 It will be used in your plugin's card in the _Entrepôt_ tab of the "Add Plugins" Administration screen. This is optional. If not set, a default icon will be used.
 
-### The `tags` property
+## The `tags` property
 
 Unused for now. Depending on the popularity of the _Entrepôt_ and the number of registered plugins, filtering plugins by tags will be implemented.
 
-### The `README` property
+## The `README` property
 
 Optional (but advised!). Used when a user clicks on the "View details" link of the plugin's row into the "Plugins" Administration screen, or when the user clicks on the "More details" link of the plugin's card into the _Entrepôt_ tab of the "Add Plugins" Administration screen
 
-### The `dependencies` property
+## The `dependencies` property
 
 Optionnal. Introduced in **version 1.1.0**. This property allows you to display the plugin dependencies of your plugin. It's an array of objects where the object key is the name of the function that needs to be available for your plugin to run. The value is the plugin name of your dependency. You can have more than one dependency. For instance here is the `dependencies` parameter of the BP Idea Stream plugin:
 
@@ -91,6 +91,6 @@ Optionnal. Introduced in **version 1.1.0**. This property allows you to display 
 ],
 ```
 
-### The `urls` property
+## The `urls` property
 
 Optional. Introduced in **version 1.2.0**. This property allows you to display more links into the modal that pops when a user clicks on the "View details" link of the plugin's row into the "Plugins" Administration screen, or when the user clicks on the "More details" link of the plugin's card into the _Entrepôt_ tab of the "Add Plugins" Administration screen. You can now include a link to the CHANGELOG.md, a donate link, and a link to the Wiki of your repository.

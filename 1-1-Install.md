@@ -1,4 +1,4 @@
-## Installation
+# Installation
 
 The installation process is manual. I advise you to follow the following steps:
 

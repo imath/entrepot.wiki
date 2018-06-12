@@ -2,7 +2,7 @@
 
 Since **version 1.1.0**, Plugin authors can enjoy the Entrepôt Upgrade API when a new version of their plugin needs to do some specific database edits or migrations. It can be creating a new table, moving a bunch of metadata etc.. So instead of running a quite long task as soon as the plugin is updated, they can register smaller tasks into this new API.
 
-## Registering the upgrade tasks
+# Registering the upgrade tasks
 
 To add your plugin upgrade tasks, you will need to hook to the `entrepot_register_upgrade_tasks` action and use the `entrepot_register_upgrade_tasks()` function.
 
@@ -22,7 +22,7 @@ function example_register_upgrade_task() {
 add_action( 'entrepot_register_upgrade_tasks', 'example_register_upgrade_task' );
 ```
 
-## The list of upgrade tasks
+# The list of upgrade tasks
 
 This list is an `array` keyed by version numbers containing a list (another `array`) of task(s) (another `array`!). For example it could look like:
 
