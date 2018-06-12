@@ -1,4 +1,4 @@
-## [Home](./Home.md)
+## [Home](./Home)
 
 1. User Guides
   - [Installation](./1-1-Install)
