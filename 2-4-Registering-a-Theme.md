@@ -4,7 +4,7 @@
 
 _Entrepôt_ is using a specific process to install and upgrade the theme you wish to register. The easiest part of this process is to include in your theme's main CSS file header tags a new tag containing the URL to your plugin's GitHub repository. Below is the main theme's CSS file header tags of _Vingt DixSept_.
 
-## A specific plugin header tag
+## A specific theme header tag
 
 ```php
 <?php
