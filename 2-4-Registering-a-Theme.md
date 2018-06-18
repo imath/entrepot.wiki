@@ -87,13 +87,13 @@ It needs to be your GitHub username e.g. `https://github.com/{username}/{reposit
 
 ## The `template` property
 
+If your theme is a child theme, you need to fill this property with the slug of an existing Theme into the WordPress.org repository your theme is a child of.
+
 ## The `description` property
 
 It will be used in your theme's card in the _Entrepôt_ tab of the "Add Themes" Administration screen. This is required. You need to include at least the american (`en_US`) version of the description of your theme.
 
 ## The `screenshot` property
-
-If your theme is a child theme, you need to fill this property with the slug of an existing Theme into the WordPress.org repository your theme is a child of.
 
 It will be used in your plugin's card in the _Entrepôt_ tab of the "Add Themes" Administration screen. This is required. It needs to be a png or a jpg image.
 
