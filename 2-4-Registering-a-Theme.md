@@ -2,7 +2,7 @@
 
 > Since version 1.4.0 of the _Entrepôt_, you can know register Themes.
 
-_Entrepôt_ is using a specific process to install and upgrade the theme you wish to register. The easiest part of this process is to include in your theme's main CSS file header tags a new tag containing the URL to your plugin's GitHub repository. Below is the main theme's CSS file header tags of _Vingt DixSept_.
+_Entrepôt_ is using a specific process to install and upgrade the theme you wish to register. The easiest part of this process is to include in your theme's main CSS file header tags a new tag containing the URL to your theme's GitHub repository. Below is the main theme's CSS file header tags of _Vingt DixSept_.
 
 ## A specific theme header tag
 
@@ -95,7 +95,7 @@ It will be used in your theme's card in the _Entrepôt_ tab of the "Add Themes" 
 
 ## The `screenshot` property
 
-It will be used in your plugin's card in the _Entrepôt_ tab of the "Add Themes" Administration screen. This is required. It needs to be a png or a jpg image.
+It will be used in your theme's card in the _Entrepôt_ tab of the "Add Themes" Administration screen. This is required. It needs to be a png or a jpg image.
 
 ## The `tags` property
 
