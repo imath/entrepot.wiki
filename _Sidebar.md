@@ -10,3 +10,4 @@
   - [Using GitHub Releases](./2-1-Using-Github-Releases)
   - [Registering a Plugin repository](./2-2-Registering-a-Plugin)
   - [Using the Upgrade API](./2-3-Enjoying-the-Upgrade-API)
+  - [Registering a Theme repository](./2-4-Registering-a-Theme)
