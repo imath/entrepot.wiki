@@ -29,7 +29,7 @@ As you can see above the new tag to add is `GitHub Plugin URI:`. This tag is als
 
 To register your plugin you simply need to submit a Pull Request on this repository to add a JSON file containing all the informations _Entrepôt_ will need to install and keep your plugin updated on users' WordPress sites.
 
-This file will need to be added to the `/repositories` directory. The name of the JSON file needs to be the same as the slug parameter of the JSON object. For instance the _Entrepôt_ plugin is using `/repositories/entrepot.json` as the name for this file.
+This file will need to be added to the `/repositories/plugins` directory. The name of the JSON file needs to be the same as the slug parameter of the JSON object. For instance the _Entrepôt_ plugin is using `/repositories/plugins/entrepot.json` as the name for this file.
 
 ```js
 {
