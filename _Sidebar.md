@@ -7,7 +7,7 @@
   - [Plugin version manager](./1-4-Plugin-version-manager)
   - [Entrepôt Theme repositories](./1-5-Entrepot-Theme-Repositories)
 2. Developer Guides
-  - [Using GitHub Releases](./2-1-Using-Github-Releases)
+  - [Using GitHub Releases](./2-1-Using-GitHub-Releases)
   - [Registering a Plugin repository](./2-2-Registering-a-Plugin)
   - [Using the Upgrade API](./2-3-Enjoying-the-Upgrade-API)
   - [Registering a Theme repository](./2-4-Registering-a-Theme)

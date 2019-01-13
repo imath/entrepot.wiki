@@ -186,6 +186,17 @@ Unused for now. Depending on the popularity of the _Entrepôt_ and the number of
 
 Optional (but advised!). Used when a user clicks on the "Name of your block" link of your block's card.
 
+## The `dependencies` property
+
+Optional. This property allows you to display the plugin/theme/WordPress version dependencies of your block type. It's an array of objects where the object key is the name of the function that needs to be available for your block type to run. The value is the lugin/theme/WordPress version name of your dependency. You can have more than one dependency. For instance here is the `dependencies` parameter of the BP Idea Stream plugin:
+
+```json
+"dependencies": [
+	{ "bp_get_displayed_user": "BuddyPress 2.6+" },
+	{ "wp_idea_stream_upgrade_to_2_4": "WP Idea Stream 2.4+" }
+],
+```
+
 ## The `urls` property
 
 Optional. This property allows you to display more links into the modal that pops when a user clicks on the "Name of your block" link of your block's card. You can include a link to the CHANGELOG.md, a donate link, and a link to the Wiki of your repository.
