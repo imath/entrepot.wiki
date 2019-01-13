@@ -11,3 +11,4 @@
   - [Registering a Plugin repository](./2-2-Registering-a-Plugin)
   - [Using the Upgrade API](./2-3-Enjoying-the-Upgrade-API)
   - [Registering a Theme repository](./2-4-Registering-a-Theme)
+  - [Registering a Block repository](./2-5-Registering-a-Block)
