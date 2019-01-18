@@ -32,5 +32,5 @@ Users will find a new Tab within their WordPress "Add Themes" Administration scr
 
 Users will find a new menu within their WordPress Administration from which they will be able to **browse**, **install**, **upgrade**, **activate** and **deactivate** the registered blocks.
 
-- Block Users Guide
+- [Block Users Guide](./1-6-Entrepot-Block-Repositories)
 - [Block Author Guide](./2-5-Registering-a-Block)

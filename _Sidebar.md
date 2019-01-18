@@ -6,7 +6,7 @@
   - [Admin Notices center](./1-3-Admin-notices-center)
   - [Plugin version manager](./1-4-Plugin-version-manager)
   - [Entrepôt Theme repositories](./1-5-Entrepot-Theme-Repositories)
-  - [Entrepôt Block repositories](./1-6-Entrepot-Block-Repositories.md)
+  - [Entrepôt Block repositories](./1-6-Entrepot-Block-Repositories)
 2. Developer Guides
   - [Using GitHub Releases](./2-1-Using-GitHub-Releases)
   - [Registering a Plugin repository](./2-2-Registering-a-Plugin)
